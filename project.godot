@@ -1,0 +1,54 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; but this is the foundation for Astro_Nuit.
+
+config_version=5
+
+[application]
+
+config/name="Astro_Nuit"
+config/description="Autonomous offline 3D planetarium, solar system simulator and astronomy encyclopedia for Android & iOS"
+config/version="0.1.0-foundation"
+run/main_scene="res://scenes/splash/Splash.tscn"
+config/features=PackedStringArray("4.3", "Mobile")
+config/icon="res://assets/icons/icon.png"
+
+[display]
+
+window/size/viewport_width=1080
+window/size/viewport_height=1920
+window/size/mode=0
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=1
+
+[rendering]
+
+renderer/rendering_method="mobile"
+textures/vram_compression/import_etc2_astc=true
+anti_aliasing/quality/msaa_3d=1
+lights_and_shadows/directional_shadow/size=2048
+environment/defaults/default_clear_color=Color(0.01, 0.01, 0.03, 1)
+
+[physics]
+
+common/physics_ticks_per_second=60
+
+[layer_names]
+
+3d_render/layer_1="sky"
+3d_render/layer_2="solar_system"
+3d_render/layer_3="ui"
+
+[autoload]
+
+AstronomyCore="*res://scripts/astronomy/AstronomyCore.gd"
+AppState="*res://scripts/core/AppState.gd"
+TimeController="*res://scripts/astronomy/TimeController.gd"
+LocationService="*res://scripts/sensors/LocationService.gd"
+SettingsManager="*res://scripts/core/SettingsManager.gd"
+
+[internationalization]
+
+locale/translations=PackedStringArray()
+locale/fallback="en"
