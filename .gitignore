@@ -1,0 +1,27 @@
+# Godot
+.import/
+.godot/
+*.translation
+export.cfg
+export_credentials.cfg
+
+# Builds
+artifacts/
+*.apk
+*.aab
+*.ipa
+*.xcarchive
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Secrets
+*.keystore
+*.jks
+secrets/
